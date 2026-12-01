@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.3.1 - 2026-12-01
+
+### What's Changed
+
+#### 🧩 Dependency Updates
+
+<details>
+<summary>12 changes</summary>
+- chore(ci): pin GitHub Actions to commit SHAs @brpaz (#70)
+- fix(deps): update module github.com/google/go-github/v91 to v93 @[renovate[bot]](https://github.com/apps/renovate) (#65)
+- chore(deps): update stefanzweifel/changelog-updater-action digest to f7c43fe @[renovate[bot]](https://github.com/apps/renovate) (#68)
+- chore(deps): update golang docker tag to v1.27.4 @[renovate[bot]](https://github.com/apps/renovate) (#69)
+- chore(deps): update alpine:3.24 docker digest to f59abe6 @[renovate[bot]](https://github.com/apps/renovate) (#56)
+- chore(deps): update golang:1.27.3-alpine3.24 docker digest to fa3d596 @[renovate[bot]](https://github.com/apps/renovate) (#66)
+- fix(deps): update module golang.org/x/oauth2 to v0.38.0 @[renovate[bot]](https://github.com/apps/renovate) (#67)
+- chore(deps): update github actions @[renovate[bot]](https://github.com/apps/renovate) (#64)
+- chore(renovate): production-grade automerge and grouping @brpaz (#63)
+- chore(deps): update golang docker tag to v1.27.3 @[renovate[bot]](https://github.com/apps/renovate) (#60)
+- fix(deps): update module golang.org/x/oauth2 to v0.37.0 @[renovate[bot]](https://github.com/apps/renovate) (#49)
+- chore(deps): update golang docker tag to v1.27.1 @[renovate[bot]](https://github.com/apps/renovate) (#51)
+
+</details>
+**Full Changelog**: https://github.com/brpaz/github-notifications-cleaner/compare/0.3.0...v0.3.1
+
 ## 0.3.0 - 2026-09-06
 
 ### What's Changed
@@ -40,7 +64,6 @@
 </details>
 **Full Changelog**: https://github.com/brpaz/github-notifications-cleaner/compare/0.1.0...v0.2.0
 ## 0.1.0 - 2025-03-02
-
 ### What's Changed
 
 #### 🚀 Features
