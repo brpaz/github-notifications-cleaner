@@ -1,18 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "github>brpaz/renovate-config:go"
-  ],
-  "packageRules": [
-    {
-      "description": "draftsman downloads its binary from the release named by the action ref, so it must stay a tag",
-      "matchManagers": [
-        "github-actions"
-      ],
-      "matchPackageNames": [
-        "brpaz/draftsman"
-      ],
-      "pinDigests": false
-    }
-  ]
+  "extends": ["github>brpaz/renovate-config:go"]
 }
