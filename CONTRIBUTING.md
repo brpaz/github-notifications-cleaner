@@ -104,7 +104,7 @@ We also recommend squashing your commits when appropriate.
 
 ## Release process
 
-We use [Release Drafter](https://github.com/marketplace/actions/release-drafter) to automatically create draft releases with appropriate release notes, anytime a PR is merged.
+We use [draftsman](https://github.com/brpaz/draftsman) to keep a draft release up to date from the [Conventional Commits](https://www.conventionalcommits.org/) on `main`.
 
 When we are ready to create a new release, we simply publish the release, which will trigger GitHub actions, that will publish any related artifacts and commit a Changelog to the project repository.
 
