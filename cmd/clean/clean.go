@@ -6,9 +6,8 @@ import (
 	"log/slog"
 	"os"
 
-	"github.com/google/go-github/v91/github"
+	"github.com/google/go-github/v94/github"
 	"github.com/spf13/cobra"
-	"golang.org/x/oauth2"
 
 	"github.com/brpaz/github-notifications-cleaner/internal/cleaner"
 )
@@ -69,10 +68,7 @@ func initCleaner(cmd *cobra.Command) (Cleaner, context.Context, error) {
 	}
 
 	ctx := context.Background()
-	ts := oauth2.StaticTokenSource(&oauth2.Token{AccessToken: githubToken})
-	tc := oauth2.NewClient(ctx, ts)
-
-	ghClient, err := github.NewClient(github.WithHTTPClient(tc))
+	ghClient, err := github.NewClient(github.WithAuthToken(githubToken))
 	if err != nil {
 		return nil, nil, err
 	}

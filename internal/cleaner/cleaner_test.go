@@ -2,11 +2,10 @@ package cleaner_test
 
 import (
 	"context"
-	"net/http"
 	"testing"
 	"time"
 
-	"github.com/google/go-github/v91/github"
+	"github.com/google/go-github/v94/github"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"gopkg.in/h2non/gock.v1"
@@ -15,9 +14,7 @@ import (
 )
 
 func setupMockClient(t *testing.T) *github.Client {
-	httpClient := &http.Client{}
-	gock.InterceptClient(httpClient)
-	client, err := github.NewClient(github.WithHTTPClient(httpClient))
+	client, err := github.NewClient(github.WithTransport(gock.DefaultTransport))
 	require.NoError(t, err)
 	return client
 }
@@ -31,8 +28,7 @@ func TestNewNotificationsCleaner(t *testing.T) {
 	})
 
 	t.Run("WithGitHubClient option sets the client", func(t *testing.T) {
-		customHTTPClient := &http.Client{}
-		customClient, err := github.NewClient(github.WithHTTPClient(customHTTPClient))
+		customClient, err := github.NewClient()
 		require.NoError(t, err)
 
 		nc := cleaner.NewNotificationsCleaner(cleaner.WithGitHubClient(customClient))
