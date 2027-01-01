@@ -47,7 +47,7 @@ import "github.com/brpaz/github-notifications-cleaner/cmd/clean"
 
 
 <a name="NewCleanCmd"></a>
-## func [NewCleanCmd](<https://github.com/brpaz/github-notifications-cleaner/blob/main/cmd/clean/clean.go#L28>)
+## func [NewCleanCmd](<https://github.com/brpaz/github-notifications-cleaner/blob/main/cmd/clean/clean.go#L27>)
 
 ```go
 func NewCleanCmd() *cobra.Command
@@ -56,7 +56,7 @@ func NewCleanCmd() *cobra.Command
 NewCleanCmd creates a new instance of the clean command.
 
 <a name="Cleaner"></a>
-## type [Cleaner](<https://github.com/brpaz/github-notifications-cleaner/blob/main/cmd/clean/clean.go#L23-L25>)
+## type [Cleaner](<https://github.com/brpaz/github-notifications-cleaner/blob/main/cmd/clean/clean.go#L22-L24>)
 
 Cleaner defines the interface for the service that cleans up notifications.
 
